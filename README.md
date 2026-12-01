@@ -5,5 +5,4 @@
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
 ![Followers](https://img.shields.io/github/followers/takamichi-nosho?style=flat&logo=github)
 
-![GitHub の統計](https://github-readme-stats.vercel.app/api?username=takamichi-nosho&show_icons=true&hide_border=true)
-![よく使う言語](https://github-readme-stats.vercel.app/api/top-langs/?username=takamichi-nosho&layout=compact&hide_border=true)
+![GitHub の連続記録](https://streak-stats.demolab.com?user=takamichi-nosho&theme=dark&hide_border=true)
