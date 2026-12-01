@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+
+# 秘密情報
+.env
+.env.*
